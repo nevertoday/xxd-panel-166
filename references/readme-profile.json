@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 166｜Sculptural Isometric Bas-relief Diorama: rebuilds the most recognisable subject of a photo as a sculptural isometric miniature — an architectural model, sculpted landscape or bas-relief installation seen from an isometric angle, with slightly flattened masses, stepped terrain, platforms, cut sections and relief layers rising from the surface — in a limited palette of 2–4 colours from the photo over a pale warm-neutral ground, no realistic CG, glossy materials, heavy shadows or game-asset look, set in plenty of whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-166 or asks for isometric diorama, bas-relief model or sculptural miniature from a photo.",
-  "short_description": "等距浮雕微缩志：把照片主体做成等距视角的微缩模型，体块压扁，层层浮起像低浮雕",
+  "short_description": "米白切面方台·等距轴测视角·建筑沙盘：把照片主体做成等距视角的微缩模型，体块压扁，层层浮起像低浮雕",
   "zh-CN": {
-    "name": "等距浮雕微缩志",
+    "name": "米白切面方台·等距轴测视角·建筑沙盘",
+    "old_name": "等距浮雕微缩志",
+    "open": "活生生的人、云和雪山，到这儿全成了建筑模型，底下托着一块带台阶的素色底座。",
+    "points": [
+      {
+        "title": "雪山和便利店挤一块",
+        "text": "招牌写着「LAWSON」的罗森那张，富士山切齐山脚贴在屋后。大雪山和小店挤上一块底座，看着就像便利店自带的后院假山。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "云落了地，还修了台阶",
+        "text": "笑脸云那张，空中的云居然落到了方台上。角落写着「Keep your head in the clouds.」，字面叫人留在云端，画里反倒修了底座，正好唱反调。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "先定等距视角，从斜上方看，消除近大远小的变形。再把人、树和山改成带台阶的压扁雕塑块。最后只借原图两三种颜色，其余全铺素色，杂景就整齐了。",
+    "trick_prompt": "等距视角微缩建筑模型，主体与地形简化为带切面和台阶的低浮雕体块，置于方形素色底座；仅取两三种主色，哑光克制。",
+    "when": "有前后景层次的照片：小店配远山、花丛后面的车，或者海边的飞鸟。",
     "tagline": "把照片主角做成一座等距视角的微缩模型，层层浮起，像一块低浮雕。",
     "look": "照片里最好认的主体被做成一件等距视角的微缩建筑模型或雕塑景观：体块略微压扁，台阶、平台、切面和层叠地形一级级从平面里浮起来，轮廓清楚、结构简单，有纪念碑感。人物、动物、植物和器物也都变成这种带体量的模型。颜色从照片取 2–4 种，浅暖的中性色铺底，一个主色压住主体，少量深色或强调色拉开层次，不做复杂渐变和光泽。主体周围留出大量空白，少量字安静地放在留白里。",
     "traits": [
