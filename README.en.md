@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 166｜Sculptural Isometric Bas-relief Diorama
+# XXD Panel 166｜Ivory Faceted Plinth · Isometric View · Architectural Model
 
 **Builds the star of your photo into an isometric miniature model that rises in layers like a low relief.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Living people, clouds and snowy mountains all become architectural models here, set on a plain plinth with steps.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A snowy mountain squeezed in with a shop"><br><strong>A snowy mountain squeezed in with a shop</strong><br>In the Mount Fuji scene, the mountain is cut flat at its base and tucked behind the convenience store. The huge snowy mountain and the little shop share one plinth, like a rock garden built into the shop's own backyard.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The cloud lands, with steps"><br><strong>The cloud lands, with steps</strong><br>In the smiling cloud scene, the cloud in the sky has somehow landed on a square plinth. The words in the corner say “Keep your head in the clouds.” The picture does just the opposite and builds the cloud a base.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Set an isometric view first, looking down at an angle to remove the distortion that makes nearer things look bigger than distant ones. Then turn the people, trees and mountain into flattened sculptural blocks with steps. Finally, borrow just two or three colours from the original and fill everything else with plain colour to bring order to the busy scene.
+
+Copy this line:
+
+> Isometric miniature architectural model, with the main subject and terrain simplified into low-relief blocks with faceted surfaces and steps, set on a square plain plinth; use only two or three main colours, with a restrained matte finish.
+
+**When to use it:** Photos with foreground and background layers: a little shop with distant mountains, a car behind a flower bed, or birds by the sea.
+
+**Formerly:** Sculptural Isometric Bas-relief Diorama<br>**Keywords:** Isometric view · Miniature model · Bas-relief layers · Sculptural mass · Limited palette
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 166 prompt.
 
-- **What it looks like:** The most recognisable subject becomes an isometric architectural model or sculpted landscape: slightly flattened masses, with steps, platforms, cut faces and stacked terrain rising level by level from the surface, clear outlines, simple structure and a monumental feel. People, animals, plants and objects are turned into the same kind of solid model. Two to four colours from the photo are used: a pale warm neutral for the ground, one main colour for the subject and a little dark or accent colour for depth, with no complex gradients or gloss. Plenty of empty space surrounds the model, with a few quiet words in it.
-- **Keywords:** Isometric view · Miniature model · Bas-relief layers · Sculptural mass · Limited palette
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 166｜Sculptural Isometric Bas-relief Diorama: rebuilds the most recognisable subject of a photo as a sculptural isometric miniature — an architectural model, sculpted landscape or bas-relief installation seen from an isometric angle, with slightly flattened masses, stepped terrain, platforms, cut sections and relief layers rising from the surface — in a limited palette of 2–4 colours from the photo over a pale warm-neutral ground, no realistic CG, glossy materials, heavy shadows or game-asset look, set in plenty of whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-166 or asks for isometric diorama, bas-relief model or sculptural miniature from a photo.",
+  "skill_description": "XXD Panel 166｜Ivory Faceted Plinth · Isometric View · Architectural Model: rebuilds the most recognisable subject of a photo as a sculptural isometric miniature — an architectural model, sculpted landscape or bas-relief installation seen from an isometric angle, with slightly flattened masses, stepped terrain, platforms, cut sections and relief layers rising from the surface — in a limited palette of 2–4 colours from the photo over a pale warm-neutral ground, no realistic CG, glossy materials, heavy shadows or game-asset look, set in plenty of whitespace with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-166 or asks for isometric diorama, bas-relief model or sculptural miniature from a photo. Formerly Sculptural Isometric Bas-relief Diorama.",
   "short_description": "米白切面方台·等距轴测视角·建筑沙盘：把照片主体做成等距视角的微缩模型，体块压扁，层层浮起像低浮雕",
   "zh-CN": {
     "name": "米白切面方台·等距轴测视角·建筑沙盘",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Sculptural Isometric Bas-relief Diorama",
+    "name": "Ivory Faceted Plinth · Isometric View · Architectural Model",
+    "old_name": "Sculptural Isometric Bas-relief Diorama",
+    "open": "Living people, clouds and snowy mountains all become architectural models here, set on a plain plinth with steps.",
+    "points": [
+      {
+        "title": "A snowy mountain squeezed in with a shop",
+        "text": "In the Mount Fuji scene, the mountain is cut flat at its base and tucked behind the convenience store. The huge snowy mountain and the little shop share one plinth, like a rock garden built into the shop's own backyard.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "The cloud lands, with steps",
+        "text": "In the smiling cloud scene, the cloud in the sky has somehow landed on a square plinth. The words in the corner say “Keep your head in the clouds.” The picture does just the opposite and builds the cloud a base.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Set an isometric view first, looking down at an angle to remove the distortion that makes nearer things look bigger than distant ones. Then turn the people, trees and mountain into flattened sculptural blocks with steps. Finally, borrow just two or three colours from the original and fill everything else with plain colour to bring order to the busy scene.",
+    "trick_prompt": "Isometric miniature architectural model, with the main subject and terrain simplified into low-relief blocks with faceted surfaces and steps, set on a square plain plinth; use only two or three main colours, with a restrained matte finish.",
+    "when": "Photos with foreground and background layers: a little shop with distant mountains, a car behind a flower bed, or birds by the sea.",
     "tagline": "Builds the star of your photo into an isometric miniature model that rises in layers like a low relief.",
     "look": "The most recognisable subject becomes an isometric architectural model or sculpted landscape: slightly flattened masses, with steps, platforms, cut faces and stacked terrain rising level by level from the surface, clear outlines, simple structure and a monumental feel. People, animals, plants and objects are turned into the same kind of solid model. Two to four colours from the photo are used: a pale warm neutral for the ground, one main colour for the subject and a little dark or accent colour for depth, with no complex gradients or gloss. Plenty of empty space surrounds the model, with a few quiet words in it.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "等角投影の彫刻的浅浮彫ジオラマ",
-    "tagline": "写真の主役を等角投影のミニチュア模型にし、浅浮彫のように層を重ねて浮き上がらせます。",
+    "name": "ミルク色の面取り四角台・アイソメトリック視点・建築模型",
+    "old_name": "等角投影の彫刻的浅浮彫ジオラマ",
+    "open": "実在する人も、雲も、雪山も、ここではみんな建築模型になっています。段差のある無地の台座が、下から支えています。",
+    "points": [
+      {
+        "title": "雪山とコンビニがひとつに",
+        "text": "富士山の絵では、看板のあるコンビニのすぐ後ろに、山裾をまっすぐ切りそろえた富士山が貼りついています。大きな雪山と小さなお店がひとつの台座にぎゅっと収まり、コンビニの裏庭にある築山のようです。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "雲が降りて、階段まで",
+        "text": "笑顔の雲の絵では、空に浮かぶ雲が四角い台座に降りてきています。隅には「Keep your head in the clouds.」とあります。頭は雲の中に、という言葉なのに、絵では雲のほうに台座まで作られ、ちょうど逆になっています。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "まずアイソメトリックの視点を決め、斜め上から見て、近くのものが大きく遠くのものが小さくなる歪みをなくします。人や木、山は、段差のある平たい彫刻のブロックに置き換えます。仕上げに元の写真から2、3色だけを取り、ほかは無地にすると、背景がすっきりまとまります。",
+    "trick_prompt": "アイソメトリック視点のミニチュア建築模型。主役と地形は、面取りと段差のある低いレリーフ状のブロックに簡略化し、正方形の無地の台座に配置。主な色は2、3色だけを使い、マットで控えめな仕上げ。",
+    "when": "前景と後景に奥行きがある写真に。小さなお店と遠くの山、花の向こうの車、海辺を飛ぶ鳥など。",
+    "tagline": "写真の主役をアイソメトリックなミニチュア模型に仕立て、層を重ねて浮き上がらせます。低いレリーフのようです。",
     "look": "写真でいちばん目立つ主役を、等角投影の建築模型や彫刻的な風景にします。量塊は少し押しつぶされ、階段、台、切断面、重なった地形が平面から一段ずつ浮き上がり、輪郭ははっきり、構造は簡潔で、モニュメントのような存在感があります。人物、動物、植物、器物も同じように量感のある模型になります。色は写真から二〜四色で、淡く温かい中間色を地に、主役にはひとつの主色、奥行きには少しの濃い色や強調色を使い、複雑なグラデーションや光沢は入れません。模型のまわりには大きな余白があり、静かな言葉が少しだけ入ります。",
     "traits": [
-      "等角投影",
+      "アイソメトリック視点",
       "ミニチュア模型",
-      "浅浮彫の層",
-      "彫刻的な量感",
-      "限られた色"
+      "低いレリーフの層",
+      "彫刻のような量感",
+      "色数を絞った配色"
     ],
     "good": [
       "建物や量感のある場面：小さな家、街角、塔、橋、城壁",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "등각 투영 조각적 부조 디오라마",
-    "tagline": "사진 속 주인공을 등각 투영 미니어처 모형으로 만들어, 얕은 부조처럼 층층이 떠오르게 합니다.",
+    "name": "미색 절삭면 사각 단 · 아이소메트릭 투영 · 건축 모형",
+    "old_name": "등각 투영 조각적 부조 디오라마",
+    "open": "살아 있는 사람과 구름, 설산이 여기서는 모두 건축 모형이 됐어요. 그 아래에는 계단이 있는 단색 받침대가 받치고 있어요.",
+    "points": [
+      {
+        "title": "설산과 편의점이 한자리에",
+        "text": "후지산과 편의점이 있는 그림에서는 밑부분을 반듯하게 자른 후지산이 건물 뒤에 붙어 있어요. 큰 설산과 작은 가게가 받침대 하나에 함께 놓여 있으니, 편의점에 딸린 뒷마당의 인공 산처럼 보여요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "구름이 내려와 계단도 생겼어요",
+        "text": "웃는 얼굴 구름 그림에서는 하늘의 구름이 네모난 받침대 위로 내려왔어요. 구석에는 'Keep your head in the clouds.'라고 적혀 있어요. 구름 속에 머물라는 말인데, 그림에서는 받침대까지 만들어 문구와 정반대로 보여요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "먼저 아이소메트릭 투영으로 비스듬히 내려다보는 시점을 잡아 가까운 것은 크게 보이는 원근 왜곡을 없애요. 사람과 나무, 산은 계단이 있는 납작한 조각 블록 형태로 바꿔요. 마지막으로 원본의 색 두세 가지만 가져오고 나머지는 단색으로 채우면 어수선한 풍경이 정돈돼요.",
+    "trick_prompt": "아이소메트릭 투영의 미니어처 건축 모형, 주체와 지형은 절단면과 계단이 있는 낮은 부조 덩어리로 단순화해 정사각형 단색 받침대 위에 배치, 원본에서 가져온 색 두세 가지만 사용, 절제된 무광 표현",
+    "when": "앞뒤로 깊이감이 있는 사진에 잘 맞아요. 작은 가게와 먼 산, 꽃밭 뒤의 자동차, 또는 바닷가의 새 같은 장면이요.",
+    "tagline": "사진 속 주인공을 아이소메트릭 투영 미니어처 모형으로 만들어 층층이 솟아오르게 하고, 낮은 부조처럼 표현해요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공을 등각 투영 건축 모형이나 조각 풍경으로 만듭니다. 덩어리는 조금 납작하게 눌리고, 계단, 단, 잘린 면, 겹친 지형이 평면에서 한 단씩 솟아오르며, 윤곽은 또렷하고 구조는 단순해 기념비 같은 느낌이 납니다. 사람, 동물, 식물, 물건도 같은 방식의 입체 모형이 됩니다. 색은 사진에서 두세 가지, 많게는 네 가지로, 연하고 따뜻한 중간색을 바탕에, 주인공에는 주색 하나를, 깊이에는 약간의 짙은 색이나 강조색을 쓰며 복잡한 그러데이션이나 광택은 넣지 않습니다. 모형 주변은 넓게 비워 두고, 조용한 글이 조금만 들어갑니다.",
     "traits": [
-      "등각 투영",
+      "아이소메트릭 투영",
       "미니어처 모형",
-      "부조 층위",
-      "조각적 덩어리감",
-      "제한된 색"
+      "낮은 부조의 층층 구조",
+      "조각적인 덩어리감",
+      "제한된 색상 팔레트"
     ],
     "good": [
       "건물과 덩어리감 있는 장면: 작은 집, 길모퉁이, 탑, 다리, 성벽",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "ديوراما متساوية القياس بنحت بارز ضحل",
-    "tagline": "يبني بطل صورتك في مجسّم مصغّر بمنظور متساوي القياس، يرتفع طبقات كنحت بارز ضحل.",
+    "name": "منصة عاجية بأوجه مقطوعة · إسقاط متساوي القياس · مجسّم معماري",
+    "old_name": "ديوراما متساوية القياس بنحت بارز ضحل",
+    "open": "هنا يتحول أشخاص حقيقيون وسحب وجبال مغطاة بالثلج إلى نماذج معمارية، ترتكز كلها على قاعدة بسيطة بلون موحد، فيها درجات.",
+    "points": [
+      {
+        "title": "الجبل والمتجر على قاعدة واحدة",
+        "text": "في صورة جبل فوجي والمتجر الصغير، قُصّ الجبل عند سفحه ووُضع مباشرة خلف المبنى. الجبل الثلجي الكبير والمتجر الصغير على قاعدة واحدة، فيبدوان كأن للمتجر حديقة صخرية خاصة به.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "السحابة هبطت وصار لها سلّم",
+        "text": "في صورة السحابة المبتسمة، نزلت السحابة من السماء إلى منصة مربعة. وفي الزاوية عبارة «Keep your head in the clouds.»، ومعناها الحرفي أن تبقي رأسك بين السحب؛ لكن السحابة في الصورة هبطت إلى الأرض واستقرت على قاعدة، فصار المشهد يقول العكس.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "ابدأ بتحديد زاوية إسقاط متساوي القياس، وانظر من أعلى بزاوية لتتجنب تشوه المنظور الذي يجعل القريب أكبر من البعيد. ثم حوّل الشخص والأشجار والجبل إلى كتل نحتية مفلطحة ذات درجات. أخيراً، استعر لونين أو ثلاثة من الصورة الأصلية فقط، واجعل بقية المساحات بلون موحد؛ هكذا تنتظم التفاصيل المتناثرة.",
+    "trick_prompt": "أنشئ مجسّماً معمارياً مصغّراً بإسقاط متساوي القياس. بسّط العنصر الرئيسي والتضاريس إلى كتل بارزة منخفضة، ذات أوجه مقطوعة ودرجات، وضعها على قاعدة مربعة بلون موحد. استخدم لونين أو ثلاثة من الألوان الرئيسية فقط، بلمسة مطفأة ومتحفظة.",
+    "when": "استخدمها مع الصور التي فيها طبقات أمامية وخلفية: متجر صغير أمام جبل بعيد، أو سيارة خلف أزهار، أو طيور فوق شاطئ.",
+    "tagline": "يحوّل العنصر الرئيسي في صورتك إلى مجسّم مصغّر بإسقاط متساوي القياس، يرتفع على طبقات كالنحت البارز المنخفض.",
     "look": "يصبح أوضح عنصر في الصورة مجسّماً معمارياً أو منظراً منحوتاً بمنظور متساوي القياس: كتل مضغوطة قليلاً، تعلوها درجات ومنصات وأوجه مقطوعة وتضاريس متراكبة ترتفع مستوى بعد مستوى عن السطح، بحدود واضحة وبنية بسيطة وإحساس نُصُبي. ويتحول الناس والحيوانات والنباتات والأشياء إلى النوع نفسه من المجسّمات الصلبة. تُستخدم من الصورة لونان إلى أربعة ألوان: لون محايد دافئ فاتح للأرضية، ولون رئيسي واحد للعنصر، وقليل من لون داكن أو لون تأكيد للعمق، بلا تدرّجات معقدة ولا لمعان. تحيط بالمجسّم مساحة فارغة كبيرة فيها كلمات هادئة قليلة.",
     "traits": [
-      "منظور متساوي القياس",
+      "إسقاط متساوي القياس",
       "مجسّم مصغّر",
-      "طبقات نحت بارز",
+      "طبقات النحت البارز",
       "كتلة نحتية",
-      "ألوان محدودة"
+      "لوحة ألوان محدودة"
     ],
     "good": [
       "مبانٍ ومشاهد ذات كتل صلبة: بيت صغير، زاوية شارع، برج، جسر، سور مدينة",
